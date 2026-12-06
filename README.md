@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./seno-banner.png" width="100%" />
+<img src="./seno-banner.png.png" width="100%" />
 
 # SENO SOFTWARE DEVELOPMENT COMPANY
 
