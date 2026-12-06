@@ -70,3 +70,4 @@ user-friendly and scalable software products.
 **INNOVATE • BUILD • GROW**
 
 </div>
+<img src="./seno-banner.png" width="100%" />
